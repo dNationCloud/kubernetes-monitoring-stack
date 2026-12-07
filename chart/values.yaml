@@ -77,6 +77,12 @@ dnation-kubernetes-monitoring:
     labelPrometheus:
       prometheus_rule: '1'
 
+  ## Prometheus rules for Proxmox VE clusters (disabled by default)
+  ## Options and thresholds: see proxmoxRules in the dnation-kubernetes-monitoring values
+  ##
+  proxmoxRules:
+    enabled: false
+
 ######################################################################################################################
 ##
 ## Kube-prometheus-stack sub-chart configuration
